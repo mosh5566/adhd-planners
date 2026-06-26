@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mosh5566.github.io/adhd-planners/sitemap.xml
